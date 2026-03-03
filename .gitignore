@@ -1,0 +1,56 @@
+# 🔐 Environment Variables
+.env
+
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🧪 Virtual Environment
+venv/
+env/
+ENV/
+
+# 📦 Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 🧾 Logs
+*.log
+
+# 🧠 CrewAI traces (if enabled)
+.traces/
+crewai_traces/
+
+# 🧪 Testing / coverage
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+htmlcov/
+
+# 🖥 VS Code
+.vscode/
+
+# 🖥 PyCharm
+.idea/
+
+# 🪟 Windows system files
+Thumbs.db
+Desktop.ini
+
+# 🍎 macOS system files
+.DS_Store
